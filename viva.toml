@@ -1,0 +1,19 @@
+# `viva build` and `viva package` read this file. Keep the version here as the
+# single source of truth for the executable and the installer.
+#   viva build --target windows --arch amd64
+#   viva package --target windows --arch amd64 --format nsis
+
+[app]
+name = "EchoServer"
+id = "dev.echoserver.app"
+version = "0.1.37"
+executable = "EchoServer"
+package = "."
+icon = "assets/icon.png"
+
+[build]
+out = "build/dist"
+
+[windows]
+publisher = "EchoServer"
+scope = "user"
